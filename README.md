@@ -4,7 +4,7 @@ OPEN/CLOSED mouth detection from ARKit. iOS 15+, Swift 5.9+. The model is includ
 
 ## Add to Xcode
 
-Choose **File → Add Package Dependency…**, paste this repository URL and select **MouthStateKit**, version **1.0.1** or later, for your app target.
+Choose **File → Add Package Dependency…**, paste this repository URL and select **MouthStateKit**, version **1.0.0** or later, for your app target.
 
 Add **Privacy - Camera Usage Description** (`NSCameraUsageDescription`) to your app. Run on a physical device supporting ARKit face tracking.
 
